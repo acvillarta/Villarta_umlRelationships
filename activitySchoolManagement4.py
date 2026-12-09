@@ -14,7 +14,7 @@ class Person:
     @abstractmethod
     def role(self):
         pass
-    
+
 class Student(Person):
     def study(self):
         print(f"{self.name} is studying.")
@@ -29,9 +29,16 @@ class Teacher(Person):
     def role(self):
         print(f'{self.name} is a teacher')
 
+class Principal(Person):
+    def manage_school(self):
+        print(f'{self.name} is managing the school')
+
+    def role(self):
+        print(f'{self.name} is the principal')
+
 student = Student('Lina', 20)
 teacher = Teacher("Mona", 30)
-
+principal = Principal("Mr. X", 55)
 
 teacher.display_name()
 teacher.get_age()
@@ -42,4 +49,8 @@ student.display_name()
 student.get_age()
 student.study()
 student.role()
-
+print('\n')
+principal.display_name()
+principal.get_age()
+principal.manage_school()
+principal.role()
