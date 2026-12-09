@@ -17,7 +17,15 @@ class Teacher(Person):
     def teach(self):
         print(f"{self.name} is teaching.")
 
-teacher = Teacher("Mr. Smith", 40)
+student = Student('Lina', 20)
+teacher = Teacher("Mona", 30)
+
+
 teacher.display_name()
 teacher.get_age()
 teacher.teach()
+
+student.display_name()
+student.get_age()
+student.study()
+
