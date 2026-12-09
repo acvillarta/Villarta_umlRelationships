@@ -11,9 +11,19 @@ class Person:
 
 class Student(Person):
     def study(self):
-        print(f"{self.name} is studying.")
+        print(f"{self.name} is studying. \n")
 
-student1 = Student("AV", 14)
+class Teacher(Person):
+    def teach(self):
+        print(f'{self.name} is teaching \n')
+
+student1 = Student("Mona", 20)
+teacher1 = Teacher('Lina', 40)
+
 student1.display_name()
 student1.get_age()
 student1.study()
+
+teacher1.display_name()
+teacher1.get_age()
+teacher1.teach()
