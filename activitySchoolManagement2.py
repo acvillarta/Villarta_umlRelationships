@@ -9,9 +9,19 @@ class Person:
     def get_age(self):
         return self.__age
 
-person1 = Person("AV", 14)
-print(f"Name: {person1.get_name()}")
-print(f"Age: {person1.get_age()}")
+    def display_info(self):
+        print(f'Name: {self.name}')
+        print(f'Age: {self.get_age()}')
+    
 
 # Reflection
 # I think it is better to access __age through the get_age() method because it is private and cannot be accessed directly from outside the class. 
+
+class Student(Person):
+    def study(self):
+        print(f'{self.name} is studying')
+
+student1 = Student("Mona", 20)
+
+student1.display_info()
+student1.study()
