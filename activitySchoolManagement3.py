@@ -36,9 +36,17 @@ class Principal(Person):
     def role(self):
         print(f'{self.name} is the principal')
 
+class GuidanceCounselor(Person):
+    def assist_student(self):
+        print(f'{self.name} is assisting a student')
+
+    def role(self):
+        print(f'{self.name} is a guidance counselor')
+
 student1 = Student("Mona", 20)
 teacher1 = Teacher('Lina', 40)
 principal1 = Principal('Mr. X', 55)
+guidancecounselor1 = GuidanceCounselor('Mrs. Leah', 42)
 
 student1.display_name()
 student1.get_age()
@@ -54,3 +62,8 @@ principal1.display_name()
 principal1.get_age()
 principal1.manage_school()
 principal1.role()
+print('\n')
+guidancecounselor1.display_name()
+guidancecounselor1.get_age()
+guidancecounselor1.assist_student()
+guidancecounselor1.role()
