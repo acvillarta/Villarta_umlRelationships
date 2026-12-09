@@ -51,19 +51,22 @@ guidancecounselor = GuidanceCounselor('Mrs. Leah', 42)
 teacher.display_name()
 teacher.get_age()
 teacher.teach()
-teacher.role()
 print("\n")
 student.display_name()
 student.get_age()
 student.study()
-student.role()
 print('\n')
 principal.display_name()
 principal.get_age()
 principal.manage_school()
-principal.role()
 print('\n')
 guidancecounselor.display_name()
 guidancecounselor.get_age()
 guidancecounselor.assist_student()
-guidancecounselor.role()
+print('\n')
+
+object_list = [student, teacher, principal, guidancecounselor]
+
+for i in object_list:
+    i.role()
+    
